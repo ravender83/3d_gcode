@@ -1,0 +1,4 @@
+git clone https://github.com/ravender83/3d_gcode.git
+20:53 start
+
+git config --global --add safe.directory Y:/3dgcode
