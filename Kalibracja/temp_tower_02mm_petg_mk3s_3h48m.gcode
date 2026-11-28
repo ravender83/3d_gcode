@@ -4070,14 +4070,8 @@ M106 S124.95
 ;BEFORE_LAYER_CHANGE
 G92 E0.0
 ;1.2
- M104 S220 M109 S220 
-
-
-
-
-
-
-
+M104 S220
+M109 R220
 
 ;WIPE_START
 G1 F8640
@@ -4585,15 +4579,6 @@ G1 X153.813 Y101.182 E.08462
 ;BEFORE_LAYER_CHANGE
 G92 E0.0
 ;1.4
-
-
-
-
-
-
-
-
-
 ;WIPE_START
 G1 F8640
 G1 X153.813 Y103.682 E-.57726
@@ -36819,7 +36804,8 @@ M106 S124.95
 G92 E0.0
 ;11.2
 
- M104 S225 M109 S225 
+M104 S225
+M109 S225
 
 
 
@@ -67413,7 +67399,8 @@ G92 E0.0
 ;21.2
 
 
- M104 S230 M109 S230 
+M104 S230
+M109 S230
 
 
 
@@ -98637,7 +98624,8 @@ G92 E0.0
 
 
 
- M104 S235 M109 S235 
+M104 S235
+M109 S235
 
 
 
@@ -129649,7 +129637,8 @@ G92 E0.0
 
 
 
- M104 S240 M109 S240 
+M104 S240
+M109 S240
 
 
 
@@ -161156,7 +161145,8 @@ G92 E0.0
 
 
 
- M104 S245 M109 S245 
+M104 S245
+M109 S245
 
 
 
@@ -191964,7 +191954,8 @@ G92 E0.0
 
 
 
- M104 S250 M109 S250 
+M104 S250
+M109 S250
 
 
 ;WIPE_START
@@ -222777,7 +222768,8 @@ G92 E0.0
 
 
 
- M104 S255 M109 S255 
+M104 S255
+M109 S255
 
 ;WIPE_START
 G1 F8640
@@ -253209,7 +253201,8 @@ G92 E0.0
 
 
 
- M104 S260 M109 S260 
+M104 S260
+M109 S260
 ;WIPE_START
 G1 F8640
 G1 X116.829 Y108.685 E-.1839
@@ -284159,7 +284152,7 @@ M73 Q100 S0
 ; bed_custom_texture = 
 ; bed_shape = 0x0,250x0,250x210,0x210
 ; bed_temperature = 90
-; before_layer_gcode = ;BEFORE_LAYER_CHANGE\nG92 E0.0\n;[layer_z]\n{if layer_z==1.20} M104 S220 M109 S220 {endif}\n{if layer_z==11.20} M104 S225 M109 S225 {endif}\n{if layer_z==21.20} M104 S230 M109 S230 {endif}\n{if layer_z==31.20} M104 S235 M109 S235 {endif}\n{if layer_z==41.20} M104 S240 M109 S240 {endif}\n{if layer_z==51.20} M104 S245 M109 S245 {endif}\n{if layer_z==61.20} M104 S250 M109 S250 {endif}\n{if layer_z==71.20} M104 S255 M109 S255 {endif}\n{if layer_z==81.20} M104 S260 M109 S260 {endif}
+; before_layer_gcode = ;BEFORE_LAYER_CHANGE\nG92 E0.0\n;[layer_z]\n{if layer_z>=1.15 and layer_z<1.25}\nM104 S220\nM109 R220\n{endif}\n{if layer_z>=11.15 and layer_z<11.25}\nM104 S225\nM109 R225\n{endif}\n{if layer_z>=21.15 and layer_z<21.25}\nM104 S230\nM109 R230\n{endif}\n{if layer_z>=31.15 and layer_z<31.25}\nM104 S235\nM109 R235\n{endif}\n{if layer_z>=41.15 and layer_z<41.25}\nM104 S240\nM109 R240\n{endif}\n{if layer_z>=51.15 and layer_z<51.25}\nM104 S245\nM109 R245\n{endif}\n{if layer_z>=61.15 and layer_z<61.25}\nM104 S250\nM109 R250\n{endif}\n{if layer_z>=71.15 and layer_z<71.25}\nM104 S255\nM109 R255\n{endif}\n{if layer_z>=81.15}\nM104 S260\nM109 R260\n{endif}
 ; between_objects_gcode = 
 ; bottom_fill_pattern = monotonic
 ; bottom_solid_layers = 4
